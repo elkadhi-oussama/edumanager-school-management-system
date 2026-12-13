@@ -43,7 +43,7 @@ EduManager brings essential school administration workflows together in one plat
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/elkadhi-oussama/edumanager-school-management-system
 cd edumanager
 ```
 
