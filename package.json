@@ -1,0 +1,33 @@
+{
+  "name": "edumanager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EduManager - Bilingual (Arabic RTL / French LTR) School Management System for Private Schools in Tunisia",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace=apps/api run start:dev",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "build:api": "npm --workspace=apps/api run build",
+    "build:web": "npm --workspace=apps/web run build",
+    "build": "npm run build:api && npm run build:web",
+    "test:api": "npm --workspace=apps/api run test",
+    "test:api:e2e": "npm --workspace=apps/api run test:e2e",
+    "test:web": "npm --workspace=apps/web run test",
+    "prisma:generate": "npx prisma generate",
+    "prisma:validate": "npx prisma validate",
+    "prisma:migrate": "npx prisma migrate dev",
+    "prisma:seed": "npx tsx prisma/seed/seed.ts"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.7",
+    "prisma": "^7.4.0",
+    "tsx": "^4.19.3"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.4.0",
+    "@prisma/client": "^7.4.0",
+    "pg": "^8.14.1"
+  }
+}
